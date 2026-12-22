@@ -1,6 +1,6 @@
 # Tech SMP Resource Pack
 
-The custom art for servers that use Tech's Survival Suite, for Minecraft 26.1.2.
+The custom art for servers that use Tech's Survival Suite, for Minecraft 26.3.
 
 **You don't need to download this.** When you join the server, Minecraft gets it for you. Just press **Proceed**.
 
