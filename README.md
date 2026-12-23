@@ -10,4 +10,7 @@ If you want it anyway:
 2. In Minecraft, open **Options**, then **Resource Packs**, then **Open Pack Folder**.
 3. Put the ZIP in that folder, then turn the pack on in the game.
 
+**On Bedrock Edition** (phone or console) you also get the art when you join. The same file is here as
+[Tech-SMP-Bedrock-Pack.mcpack](https://github.com/Techrider1/tech-smp-resource-pack/raw/main/Tech-SMP-Bedrock-Pack.mcpack).
+
 The `packs` folder holds every version. Older servers still use the older files, so they stay there.
